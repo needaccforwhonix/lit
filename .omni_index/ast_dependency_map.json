@@ -1,0 +1,4827 @@
+[
+  {
+    "file": "Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "MANIFEST.in",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "CONTRIBUTING.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "build_package.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".dockerignore",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "pyproject.toml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements_examples_common.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "LICENSE",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements_test.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements_examples_discriminative_ai.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements_examples_generative_ai.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "RELEASE.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".gitignore",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/.nojekyll",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/tutorials/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/tutorials/sequence-salience/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/tutorials/text-salience/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/tutorials/sentiment/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/tutorials/tcav/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/tutorials/tour/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/tutorials/tab-feat-attr/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/css/new.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/css/main.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/css/prism-material-light.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/css/material.orange-cyan.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/css/material-components-web.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/css/material.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/js/material-components-web.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/js/material.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/js/material.min.js.map",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/js/age.js",
+    "dependencies": [
+      "document",
+      "pseudo"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/assets/images/pair-logo.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/faq.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/components.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/frontend_development.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/genindex.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/ui_guide.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/api.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/getting_started.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/search.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/glossary.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/demos.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/searchindex.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/docker.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/frontend_development.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/components.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/index.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/docker.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/glossary.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/demos.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/api.md.txt",
+    "dependencies": [
+      "lit_nlp.components",
+      "lit_nlp.examples.glue",
+      "lime_explainer",
+      "data",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/ui_guide.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/faq.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/getting_started.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_sources/includes/highlight_demos.md.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/includes/highlight_demos.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_images/lit-system-diagram.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/searchtools.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/language_data.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/documentation_options.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/doctools.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/basic.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/furo_custom.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/skeleton.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/debug.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/pygments.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/sphinx_highlight.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/styles/furo.css.map",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/styles/furo-extensions.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/styles/furo.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/styles/furo-extensions.css.map",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/scripts/furo-extensions.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/scripts/furo.js.map",
+    "dependencies": [
+      "Gumshoe"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/scripts/furo.js.LICENSE.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/documentation/_static/scripts/furo.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/demos/penguins.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/demos/glue.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/demos/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/dev_server.py",
+    "dependencies": [
+      "Any",
+      "app",
+      "logging",
+      "typing",
+      "inspect",
+      "termcolor",
+      "wsgi_serving",
+      "lit_nlp",
+      "absl",
+      "lit_nlp.lib"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/app.py",
+    "dependencies": [
+      "ui_state",
+      "caching",
+      "lit_nlp.components",
+      "validation",
+      "math",
+      "inspect",
+      "random",
+      "os",
+      "absl",
+      "Callable",
+      "Any",
+      "typing",
+      "dataset",
+      "core",
+      "collections.abc",
+      "utils",
+      "components",
+      "layout",
+      "types",
+      "flag_helpers",
+      "logging",
+      "threading",
+      "serialize",
+      "functools",
+      "lit_nlp.lib",
+      "lit_nlp.api",
+      "collections",
+      "model",
+      "tqdm",
+      "wsgi_app"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/server_flags.py",
+    "dependencies": [
+      "flag_helpers",
+      "pathlib",
+      "Mapping",
+      "os",
+      "flags",
+      "absl",
+      "collections.abc",
+      "lit_nlp.lib"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/server_flags_test.py",
+    "dependencies": [
+      "server_config",
+      "absltest",
+      "flags",
+      "lit_nlp",
+      "absl",
+      "server_flags",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/package.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/.pylintrc",
+    "dependencies": [
+      "in",
+      "order",
+      "fallback"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/yarn.lock",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/tsconfig.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/.eslintrc.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/server_config.py",
+    "dependencies": [
+      "config_dict",
+      "pathlib",
+      "ml_collections",
+      "ml_collections.config_dict",
+      "os",
+      "ml_collections.config_flags",
+      "config_flags"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/notebook.py",
+    "dependencies": [
+      "server_config",
+      "html",
+      "random",
+      "os",
+      "display",
+      "dev_server",
+      "google.colab",
+      "output",
+      "IPython",
+      "Any",
+      "json",
+      "typing",
+      "lit_nlp",
+      "collections.abc",
+      "layout",
+      "urllib.parse",
+      "pathlib",
+      "notebook",
+      "Mapping",
+      "lit_nlp.lib",
+      "lit_nlp.api",
+      "from",
+      "wsgi_serving",
+      "tqdm",
+      "attr"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/metrics_test.py",
+    "dependencies": [
+      "dtypes",
+      "types",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "Optional",
+      "testing_utils",
+      "absltest",
+      "metrics",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/umap_test.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "umap",
+      "testing_utils",
+      "absltest",
+      "numpy",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/pdp.py",
+    "dependencies": [
+      "components",
+      "cast",
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "functools",
+      "dataset",
+      "absl",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/ablation_flip.py",
+    "dependencies": [
+      "components",
+      "types",
+      "lit_nlp.components",
+      "Any",
+      "lit_nlp.api",
+      "logging",
+      "collections",
+      "model",
+      "Iterator",
+      "cf_utils",
+      "typing",
+      "lit_nlp.lib",
+      "absl",
+      "dataset",
+      "itertools",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/hotflip_int_test.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "lit_nlp.examples.glue",
+      "parameterized",
+      "hotflip",
+      "numpy",
+      "absltest",
+      "file_cache",
+      "lit_nlp.lib",
+      "absl.testing",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/curves_test.py",
+    "dependencies": [
+      "NamedTuple",
+      "types",
+      "caching",
+      "lit_nlp.components",
+      "curves",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "absltest",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/curves.py",
+    "dependencies": [
+      "components",
+      "cast",
+      "types",
+      "sklearn",
+      "Sequence",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "metrics",
+      "dataset",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/gradient_maps.py",
+    "dependencies": [
+      "components",
+      "dtypes",
+      "cast",
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "dataset",
+      "absl",
+      "utils",
+      "lit_nlp.components.citrus"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/umap.py",
+    "dependencies": [
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "umap",
+      "numpy",
+      "lit_nlp.lib",
+      "absl",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/pdp_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "lit_nlp.api",
+      "model",
+      "testing_utils",
+      "absltest",
+      "pdp",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/image_gradient_maps.py",
+    "dependencies": [
+      "Callable",
+      "components",
+      "types",
+      "saliency",
+      "Any",
+      "lit_nlp.api",
+      "logging",
+      "image_utils",
+      "model",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "dataset",
+      "absl",
+      "collections.abc",
+      "abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/word_replacer_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "word_replacer",
+      "testing_utils",
+      "absltest",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/core.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "curves",
+      "lime_explainer",
+      "ablation_flip",
+      "shap_explainer",
+      "word_replacer",
+      "pca",
+      "components",
+      "gradient_maps",
+      "umap",
+      "projection",
+      "model_salience",
+      "scrambler",
+      "metrics",
+      "thresholder",
+      "tcav",
+      "salience_clustering",
+      "hotflip",
+      "lit_nlp.api",
+      "model",
+      "regression_results",
+      "nearest_neighbors",
+      "classification_results",
+      "pdp"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/thresholder_int_test.py",
+    "dependencies": [
+      "types",
+      "caching",
+      "lit_nlp.components",
+      "lit_nlp.examples.glue",
+      "parameterized",
+      "lit_nlp.api",
+      "absltest",
+      "file_cache",
+      "dataset",
+      "thresholder",
+      "lit_nlp.lib",
+      "absl.testing",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/scrambler.py",
+    "dependencies": [
+      "components",
+      "types",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "random",
+      "copy",
+      "Optional",
+      "lit_nlp.lib",
+      "dataset",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/projection.py",
+    "dependencies": [
+      "components",
+      "types",
+      "caching",
+      "lit_nlp.api",
+      "logging",
+      "threading",
+      "model",
+      "typing",
+      "Optional",
+      "dataset",
+      "Hashable",
+      "absl",
+      "collections.abc",
+      "lit_nlp.lib"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/annotators.py",
+    "dependencies": [
+      "components",
+      "types",
+      "Any",
+      "lit_nlp.api",
+      "typing",
+      "lit_nlp.lib",
+      "dataset",
+      "attr",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/ablation_flip_int_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "lit_nlp.examples.glue",
+      "absl.testing",
+      "lit_nlp.api",
+      "absltest",
+      "numpy",
+      "lit_nlp.lib",
+      "file_cache",
+      "collections.abc",
+      "ablation_flip",
+      "Iterable",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/tcav.py",
+    "dependencies": [
+      "components",
+      "types",
+      "Any",
+      "Sequence",
+      "sklearn.linear_model",
+      "lit_nlp.api",
+      "math",
+      "model",
+      "typing",
+      "random",
+      "scipy.stats",
+      "sklearn.model_selection",
+      "numpy",
+      "lit_nlp.lib",
+      "dataclasses",
+      "dataset",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/lime_explainer_test.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "parameterized",
+      "lime_explainer",
+      "absltest",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/hotflip_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "parameterized",
+      "hotflip",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "Optional",
+      "absltest",
+      "numpy",
+      "lit_nlp.lib",
+      "dataset",
+      "utils",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/sequence_salience.py",
+    "dependencies": [
+      "components",
+      "dtypes",
+      "types",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "Optional",
+      "numpy",
+      "lit_nlp.lib",
+      "dataset",
+      "Levenshtein",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/backtranslator.py",
+    "dependencies": [
+      "components",
+      "types",
+      "translate_v2",
+      "Sequence",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "typing",
+      "Optional",
+      "lit_nlp.lib",
+      "pandas",
+      "dataset",
+      "absl",
+      "collections.abc",
+      "utils",
+      "google.cloud"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/word_replacer.py",
+    "dependencies": [
+      "components",
+      "types",
+      "re",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "typing",
+      "Iterator",
+      "Optional",
+      "lit_nlp.lib",
+      "dataset",
+      "absl",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/ablation_flip_test.py",
+    "dependencies": [
+      "Callable",
+      "types",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "testing_utils",
+      "absltest",
+      "lit_nlp.lib",
+      "dataset",
+      "collections.abc",
+      "ablation_flip",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/scrambler_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "lit_nlp.api",
+      "testing_utils",
+      "scrambler",
+      "absltest",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/image_gradient_maps_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "image_gradient_maps",
+      "lit_nlp.api",
+      "image_utils",
+      "model",
+      "Image",
+      "absltest",
+      "numpy",
+      "dataset",
+      "PIL",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/nearest_neighbors.py",
+    "dependencies": [
+      "components",
+      "types",
+      "Sequence",
+      "lit_nlp.api",
+      "distance",
+      "model",
+      "typing",
+      "Optional",
+      "scipy.spatial",
+      "numpy",
+      "lit_nlp.lib",
+      "dataclasses",
+      "dataset",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/model_salience.py",
+    "dependencies": [
+      "components",
+      "dtypes",
+      "types",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "Optional",
+      "lit_nlp.lib",
+      "dataset",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/gradient_maps_test.py",
+    "dependencies": [
+      "gradient_maps",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "testing_utils",
+      "absltest",
+      "numpy",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/regression_results_test.py",
+    "dependencies": [
+      "dtypes",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "regression_results",
+      "testing_utils",
+      "absltest",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/metrics.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "scipy.spatial",
+      "stats",
+      "absl",
+      "Any",
+      "rouge_score",
+      "typing",
+      "dataset",
+      "components",
+      "types",
+      "sklearn",
+      "scipy",
+      "logging",
+      "sacrebleu",
+      "rouge_scorer",
+      "metrics",
+      "lit_nlp.api",
+      "distance",
+      "collections",
+      "model",
+      "preprocessing",
+      "numpy",
+      "classification_results"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/cf_utils.py",
+    "dependencies": [
+      "types",
+      "Any",
+      "re",
+      "lit_nlp.api",
+      "typing",
+      "numpy"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/salience_clustering.py",
+    "dependencies": [
+      "components",
+      "types",
+      "sklearn",
+      "Sequence",
+      "lit_nlp.api",
+      "model",
+      "cluster",
+      "typing",
+      "Optional",
+      "numpy",
+      "dataset",
+      "collections.abc"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/classification_results_test.py",
+    "dependencies": [
+      "dtypes",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "testing_utils",
+      "absltest",
+      "numpy",
+      "classification_results",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/cf_utils_test.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "cf_utils",
+      "absltest",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/tcav_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "absltest",
+      "numpy",
+      "tcav",
+      "dataset",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/classification_results.py",
+    "dependencies": [
+      "components",
+      "dtypes",
+      "cast",
+      "types",
+      "Sequence",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "dataset",
+      "collections.abc",
+      "utils",
+      "numbers"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/pca_test.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "testing_utils",
+      "numpy",
+      "absltest",
+      "lit_nlp.lib",
+      "absl.testing",
+      "pca"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/lime_explainer.py",
+    "dependencies": [
+      "components",
+      "dtypes",
+      "types",
+      "Any",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "lime",
+      "functools",
+      "dataset",
+      "lit_nlp.components.citrus",
+      "absl",
+      "collections.abc",
+      "utils",
+      "Iterable"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/remote_model.py",
+    "dependencies": [
+      "types",
+      "six",
+      "Any",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "serialize",
+      "typing",
+      "urllib",
+      "absl",
+      "requests",
+      "lit_nlp.lib"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/static_preds_test.py",
+    "dependencies": [
+      "static_preds",
+      "types",
+      "lit_nlp.components",
+      "lit_nlp.api",
+      "absltest",
+      "dataset",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/nearest_neighbors_test.py",
+    "dependencies": [
+      "types",
+      "caching",
+      "lit_nlp.components",
+      "lit_nlp.api",
+      "model",
+      "testing_utils",
+      "nearest_neighbors",
+      "absltest",
+      "numpy",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/tcav_int_test.py",
+    "dependencies": [
+      "caching",
+      "lit_nlp.components",
+      "lit_nlp.examples.glue",
+      "parameterized",
+      "lit_nlp.api",
+      "random",
+      "testing_utils",
+      "absltest",
+      "file_cache",
+      "tcav",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/hotflip.py",
+    "dependencies": [
+      "components",
+      "types",
+      "lit_nlp.components",
+      "Any",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "cf_utils",
+      "Iterator",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "absl",
+      "dataset",
+      "itertools",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/minimal_targeted_counterfactuals_test.py",
+    "dependencies": [
+      "types",
+      "caching",
+      "unittest",
+      "lit_nlp.components",
+      "lit_nlp.api",
+      "model",
+      "minimal_targeted_counterfactuals",
+      "scipy.special",
+      "absltest",
+      "numpy",
+      "mock",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/salience_clustering_test.py",
+    "dependencies": [
+      "dtypes",
+      "gradient_maps",
+      "salience_clustering",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "lime_explainer",
+      "testing_utils",
+      "absltest",
+      "numpy",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/pca.py",
+    "dependencies": [
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "numpy",
+      "lit_nlp.lib",
+      "absl",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/minimal_targeted_counterfactuals.py",
+    "dependencies": [
+      "components",
+      "types",
+      "caching",
+      "lit_nlp.components",
+      "Any",
+      "lit_nlp.api",
+      "logging",
+      "collections",
+      "model",
+      "typing",
+      "numpy",
+      "lit_nlp.lib",
+      "absl",
+      "dataset",
+      "cf_utils",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/index.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "collections",
+      "model",
+      "typing",
+      "Mapping",
+      "Optional",
+      "os",
+      "lit_nlp.lib",
+      "dataset",
+      "absl",
+      "collections.abc",
+      "utils",
+      "annoy",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/shap_explainer_test.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.components",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "shap_explainer",
+      "Optional",
+      "testing_utils",
+      "absltest",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/regression_results.py",
+    "dependencies": [
+      "components",
+      "dtypes",
+      "cast",
+      "types",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "lit_nlp.lib",
+      "dataset",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/static_preds.py",
+    "dependencies": [
+      "types",
+      "caching",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "Optional",
+      "dataset",
+      "collections.abc",
+      "lit_nlp.lib",
+      "Iterable"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/thresholder.py",
+    "dependencies": [
+      "components",
+      "types",
+      "lit_nlp.components",
+      "lit_nlp.api",
+      "math",
+      "model",
+      "typing",
+      "Mapping",
+      "Optional",
+      "numpy",
+      "lit_nlp.lib",
+      "metrics",
+      "dataset",
+      "attr",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/shap_explainer.py",
+    "dependencies": [
+      "components",
+      "dtypes",
+      "types",
+      "shap",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "Optional",
+      "numpy",
+      "lit_nlp.lib",
+      "pandas",
+      "dataset",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/citrus/helpers.py",
+    "dependencies": [
+      "Any",
+      "Sequence",
+      "math",
+      "typing",
+      "numpy",
+      "attr",
+      "collections.abc"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/citrus/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/citrus/utils_test.py",
+    "dependencies": [
+      "parameterized",
+      "numpy",
+      "absltest",
+      "tensorflow.compat.v2",
+      "lit_nlp.components.citrus",
+      "utils",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/citrus/lime_test.py",
+    "dependencies": [
+      "parameterized",
+      "scipy",
+      "lime_text",
+      "collections",
+      "special",
+      "absltest",
+      "numpy",
+      "lime",
+      "functools",
+      "stats",
+      "lit_nlp.components.citrus",
+      "utils",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/citrus/utils.py",
+    "dependencies": [
+      "numpy"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/components/citrus/lime.py",
+    "dependencies": [
+      "Callable",
+      "sklearn",
+      "helpers",
+      "Any",
+      "typing",
+      "numpy",
+      "metrics",
+      "functools",
+      "linear_model",
+      "collections.abc",
+      "utils",
+      "lit_nlp.components.citrus"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gunicorn_config.py",
+    "dependencies": [
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/blank_slate_demo.py",
+    "dependencies": [
+      "sys",
+      "lit_nlp.examples.glue",
+      "Sequence",
+      "app",
+      "logging",
+      "model",
+      "typing",
+      "Optional",
+      "lit_nlp.examples.penguin",
+      "flags",
+      "dev_server",
+      "collections.abc",
+      "lit_nlp",
+      "absl",
+      "server_flags",
+      "data",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/penguin/data.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.api",
+      "typing",
+      "Mapping",
+      "Optional",
+      "dataset",
+      "collections.abc",
+      "tensorflow_datasets"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/penguin/model.py",
+    "dependencies": [
+      "types",
+      "tf_keras",
+      "lit_nlp.api",
+      "model",
+      "lit_nlp.examples.penguin",
+      "os",
+      "numpy",
+      "file_cache",
+      "lit_nlp.lib",
+      "data"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/penguin/model_int_test.py",
+    "dependencies": [
+      "lit_nlp.examples.penguin",
+      "absltest",
+      "model",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/penguin/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/penguin/demo.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "dev_server",
+      "absl",
+      "server_flags",
+      "data",
+      "app",
+      "typing",
+      "Optional",
+      "lit_nlp.examples.penguin",
+      "lit_nlp",
+      "collections.abc",
+      "layout",
+      "logging",
+      "sys",
+      "Sequence",
+      "lit_nlp.api",
+      "model",
+      "minimal_targeted_counterfactuals",
+      "flags"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/vertexai_models.py",
+    "dependencies": [
+      "vertexai",
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "time",
+      "typing",
+      "Optional",
+      "generative_models",
+      "aiplatform",
+      "collections.abc",
+      "Iterable",
+      "google.cloud"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/model.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.api",
+      "app",
+      "model",
+      "serialize",
+      "constants",
+      "lit_nlp.lib",
+      "lit_nlp.examples.gcp",
+      "lit_nlp",
+      "requests",
+      "utils",
+      "lit_nlp.examples.prompt_debugging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/model_server_gunicorn_config.py",
+    "dependencies": [
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/vertexai_models_test.py",
+    "dependencies": [
+      "vertexai",
+      "unittest",
+      "vertexai_models",
+      "generative_models",
+      "aiplatform",
+      "absltest",
+      "mock",
+      "lit_nlp.examples.gcp",
+      "absl.testing",
+      "google.cloud"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/constants.py",
+    "dependencies": [
+      "enum"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/model_server.py",
+    "dependencies": [
+      "Sequence",
+      "app",
+      "serialize",
+      "constants",
+      "lit_nlp.examples.gcp",
+      "os",
+      "lit_nlp.lib",
+      "functools",
+      "wsgi_app",
+      "absl",
+      "collections.abc",
+      "utils",
+      "lit_nlp.examples.prompt_debugging",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/server.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "dev_server",
+      "lit_nlp.examples.gcp",
+      "absl",
+      "server_flags",
+      "app",
+      "typing",
+      "Optional",
+      "word_replacer",
+      "datasets",
+      "lit_nlp",
+      "collections.abc",
+      "lit_nlp.examples.prompt_debugging",
+      "layouts",
+      "logging",
+      "scrambler",
+      "sys",
+      "Sequence",
+      "model",
+      "vertexai_models",
+      "flags"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/server_gunicorn_config.py",
+    "dependencies": [
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/gcp/model_server_test.py",
+    "dependencies": [
+      "webtest",
+      "unittest",
+      "parameterized",
+      "constants",
+      "os",
+      "absltest",
+      "mock",
+      "model_server",
+      "lit_nlp.examples.gcp",
+      "lit_nlp.examples.prompt_debugging",
+      "utils",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/tools/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/tools/glue_trainer.py",
+    "dependencies": [
+      "tf_keras",
+      "lit_nlp.examples.glue",
+      "Sequence",
+      "logging",
+      "app",
+      "serialize",
+      "os",
+      "flags",
+      "absl",
+      "collections.abc",
+      "lit_nlp.lib",
+      "data",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/tydi/data.py",
+    "dependencies": [
+      "dtypes",
+      "types",
+      "re",
+      "lit_nlp.api",
+      "dataset",
+      "tensorflow_datasets"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/tydi/model.py",
+    "dependencies": [
+      "types",
+      "Iterable",
+      "lit_nlp.api",
+      "model",
+      "numpy",
+      "lit_nlp.examples.tydi",
+      "transformers",
+      "collections.abc",
+      "data"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/tydi/requirements.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/tydi/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/tydi/demo.py",
+    "dependencies": [
+      "lit_nlp.components",
+      "sys",
+      "Sequence",
+      "app",
+      "logging",
+      "model",
+      "typing",
+      "Optional",
+      "word_replacer",
+      "os",
+      "flags",
+      "dev_server",
+      "collections.abc",
+      "lit_nlp.examples.tydi",
+      "lit_nlp",
+      "absl",
+      "server_flags",
+      "data"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/notebooks/LIT_components_example.ipynb",
+    "dependencies": [
+      "gradient_maps",
+      "lit_nlp.components",
+      "lit_nlp.examples.glue",
+      "notebook",
+      "logging",
+      "lime_explainer",
+      "scrambler",
+      "pandas",
+      "metrics",
+      "absl",
+      "lit_nlp",
+      "attr",
+      "itertools",
+      "data",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/notebooks/LIT_sentiment_classifier.ipynb",
+    "dependencies": [
+      "lit_nlp.examples.glue",
+      "logging",
+      "notebook",
+      "lit_nlp",
+      "absl",
+      "data",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/custom_module/potato_demo.py",
+    "dependencies": [
+      "os",
+      "dev_server",
+      "file_cache",
+      "absl",
+      "server_flags",
+      "data",
+      "app",
+      "typing",
+      "Optional",
+      "lit_nlp",
+      "collections.abc",
+      "layout",
+      "lit_nlp.examples.glue",
+      "pathlib",
+      "logging",
+      "lit_nlp.lib",
+      "models",
+      "sys",
+      "Sequence",
+      "lit_nlp.api",
+      "flags"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/custom_module/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/custom_module/potato.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/data.py",
+    "dependencies": [
+      "types",
+      "tensorflow_datasets",
+      "lit_nlp.api",
+      "typing",
+      "Optional",
+      "lit_nlp.lib",
+      "pandas",
+      "file_cache",
+      "dataset",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/model_int_test.py",
+    "dependencies": [
+      "lit_nlp.examples.glue",
+      "parameterized",
+      "Any",
+      "typing",
+      "absltest",
+      "file_cache",
+      "lit_nlp.lib",
+      "absl.testing",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/models_test.py",
+    "dependencies": [
+      "lit_nlp.examples.glue",
+      "parameterized",
+      "numpy",
+      "absltest",
+      "attr",
+      "absl.testing",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/model_utils_test.py",
+    "dependencies": [
+      "lit_nlp.examples.glue",
+      "model_utils",
+      "numpy",
+      "os",
+      "absltest",
+      "transformers",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/models.py",
+    "dependencies": [
+      "os",
+      "file_cache",
+      "tensorflow",
+      "Any",
+      "re",
+      "typing",
+      "collections.abc",
+      "utils",
+      "types",
+      "tf_keras",
+      "lit_nlp.examples.glue",
+      "threading",
+      "model_utils",
+      "lit_nlp.lib",
+      "lit_nlp.api",
+      "model",
+      "numpy",
+      "attr",
+      "transformers",
+      "Iterable"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/model_utils.py",
+    "dependencies": [
+      "transformers",
+      "logging",
+      "typing",
+      "Optional",
+      "absl"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/demo.py",
+    "dependencies": [
+      "sys",
+      "lit_nlp.examples.glue",
+      "Sequence",
+      "app",
+      "logging",
+      "typing",
+      "Optional",
+      "flags",
+      "dev_server",
+      "collections.abc",
+      "lit_nlp",
+      "absl",
+      "server_flags",
+      "data",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/testdata/bert_tokenizer/tokenizer_config.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/testdata/bert_tokenizer/vocab.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/testdata/bert_tokenizer/config.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/glue/testdata/bert_tokenizer/special_tokens_map.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/utils_test.py",
+    "dependencies": [
+      "absl.testing",
+      "parameterized",
+      "absltest",
+      "utils",
+      "lit_nlp.examples.prompt_debugging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/prompt_examples.jsonl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/constants.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.api"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/models.py",
+    "dependencies": [
+      "types",
+      "Sequence",
+      "lit_nlp.api",
+      "logging",
+      "app",
+      "model",
+      "keras_lms",
+      "typing",
+      "Optional",
+      "keras",
+      "os",
+      "torch",
+      "lit_nlp",
+      "absl",
+      "collections.abc",
+      "transformers_lms",
+      "lit_nlp.examples.prompt_debugging"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/utils.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/transformers_lms.py",
+    "dependencies": [
+      "file_cache",
+      "torch",
+      "absl",
+      "tensorflow",
+      "Any",
+      "typing",
+      "constants",
+      "collections.abc",
+      "utils",
+      "lit_nlp.examples.prompt_debugging",
+      "types",
+      "logging",
+      "functools",
+      "lit_nlp.lib",
+      "enum",
+      "Sequence",
+      "lit_nlp.api",
+      "model",
+      "numpy",
+      "transformers"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/layouts.py",
+    "dependencies": [
+      "layout",
+      "lit_nlp.api"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/transformers_lms_int_test.py",
+    "dependencies": [
+      "parameterized",
+      "tokenization_utils",
+      "numpy",
+      "absltest",
+      "transformers",
+      "lit_nlp.examples.prompt_debugging",
+      "transformers_lms",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/datasets.py",
+    "dependencies": [
+      "types",
+      "re",
+      "lit_nlp.api",
+      "json",
+      "logging",
+      "app",
+      "typing",
+      "Mapping",
+      "Optional",
+      "copy",
+      "os",
+      "lit_nlp",
+      "functools",
+      "dataset",
+      "absl",
+      "collections.abc"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/server.py",
+    "dependencies": [
+      "sys",
+      "Sequence",
+      "layouts",
+      "app",
+      "logging",
+      "typing",
+      "Optional",
+      "flags",
+      "dev_server",
+      "datasets",
+      "collections.abc",
+      "lit_nlp",
+      "absl",
+      "server_flags",
+      "lit_nlp.examples.prompt_debugging",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/keras_lms.py",
+    "dependencies": [
+      "inspect",
+      "keras",
+      "file_cache",
+      "torch",
+      "absl",
+      "tensorflow",
+      "typing",
+      "constants",
+      "Optional",
+      "collections.abc",
+      "utils",
+      "lit_nlp.examples.prompt_debugging",
+      "types",
+      "logging",
+      "functools",
+      "lit_nlp.lib",
+      "models",
+      "keras_nlp",
+      "Sequence",
+      "lit_nlp.api",
+      "model"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/examples/prompt_debugging/notebook.py",
+    "dependencies": [
+      "Sequence",
+      "layouts",
+      "notebook",
+      "datasets",
+      "lit_nlp",
+      "collections.abc",
+      "lit_nlp.examples.prompt_debugging",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/.vscode/settings.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/validation_test.py",
+    "dependencies": [
+      "types",
+      "validation",
+      "parameterized",
+      "lit_nlp.api",
+      "testing_utils",
+      "absltest",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/validation.py",
+    "dependencies": [
+      "cast",
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "model",
+      "typing",
+      "termcolor",
+      "dataset",
+      "absl"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/file_cache_test.py",
+    "dependencies": [
+      "parameterized",
+      "absltest",
+      "file_cache",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/caching_test.py",
+    "dependencies": [
+      "caching",
+      "parameterized",
+      "lit_nlp.api",
+      "testing_utils",
+      "absltest",
+      "dataset",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/utils_test.py",
+    "dependencies": [
+      "Callable",
+      "types",
+      "parameterized",
+      "Any",
+      "lit_nlp.api",
+      "typing",
+      "copy",
+      "absltest",
+      "numpy",
+      "lit_nlp.lib",
+      "collections.abc",
+      "utils",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/testing_utils.py",
+    "dependencies": [
+      "types",
+      "numpy.testing",
+      "lit_nlp.api",
+      "model",
+      "numpy",
+      "collections.abc",
+      "Iterable"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/wsgi_app.py",
+    "dependencies": [
+      "traceback",
+      "six",
+      "logging",
+      "mimetypes",
+      "time",
+      "werkzeug",
+      "six.moves.urllib.parse",
+      "os",
+      "wrappers",
+      "absl",
+      "wsgiref.handlers",
+      "urlparse"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/image_utils.py",
+    "dependencies": [
+      "io",
+      "typing",
+      "Image",
+      "matplotlib.cm",
+      "Optional",
+      "numpy",
+      "ImageEnhance",
+      "PIL",
+      "base64"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/file_cache.py",
+    "dependencies": [
+      "parse",
+      "os",
+      "absl",
+      "once",
+      "tarfile",
+      "typing",
+      "urllib",
+      "shutil",
+      "requests",
+      "BinaryIO",
+      "collections.abc",
+      "logging",
+      "Mapping",
+      "functools",
+      "hashlib",
+      "sys",
+      "tempfile",
+      "tqdm",
+      "flags",
+      "filelock",
+      "zipfile"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/image_utils_test.py",
+    "dependencies": [
+      "parameterized",
+      "image_utils",
+      "Image",
+      "numpy",
+      "absltest",
+      "PIL",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/ui_state.py",
+    "dependencies": [
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "typing",
+      "Optional",
+      "dataset",
+      "attr",
+      "absl"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/wsgi_serving.py",
+    "dependencies": [
+      "wsgiref.simple_server",
+      "serving",
+      "logging",
+      "threading",
+      "typing",
+      "termcolor",
+      "socket",
+      "Optional",
+      "werkzeug",
+      "portpicker",
+      "wsgiref",
+      "validate",
+      "absl"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/flag_helpers.py",
+    "dependencies": [
+      "enum"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/serialize.py",
+    "dependencies": [
+      "dtypes",
+      "types",
+      "Any",
+      "lit_nlp.api",
+      "json",
+      "typing",
+      "numpy",
+      "MappingProxyType"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/utils.py",
+    "dependencies": [
+      "Callable",
+      "types",
+      "Any",
+      "lit_nlp.api",
+      "threading",
+      "queue",
+      "time",
+      "typing",
+      "numpy",
+      "collections.abc",
+      "itertools",
+      "uuid"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/caching.py",
+    "dependencies": [
+      "Callable",
+      "types",
+      "Any",
+      "lit_nlp.api",
+      "logging",
+      "threading",
+      "model",
+      "serialize",
+      "typing",
+      "os",
+      "dataset",
+      "absl",
+      "collections.abc",
+      "lit_nlp.lib",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/lib/serialize_test.py",
+    "dependencies": [
+      "dtypes",
+      "types",
+      "parameterized",
+      "lit_nlp.api",
+      "json",
+      "serialize",
+      "absltest",
+      "numpy",
+      "lit_nlp.lib",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/dtypes.py",
+    "dependencies": [
+      "Any",
+      "Sequence",
+      "typing",
+      "attr",
+      "collections.abc",
+      "abc"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/dataset_test.py",
+    "dependencies": [
+      "types",
+      "parameterized",
+      "lit_nlp.api",
+      "os",
+      "absltest",
+      "numpy",
+      "dataset",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/dataset.py",
+    "dependencies": [
+      "Callable",
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "serialize",
+      "typing",
+      "inspect",
+      "random",
+      "Optional",
+      "os",
+      "glob",
+      "lit_nlp.lib",
+      "hashlib",
+      "absl",
+      "collections.abc",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/types_test.py",
+    "dependencies": [
+      "Callable",
+      "dtypes",
+      "types",
+      "etils",
+      "parameterized",
+      "Any",
+      "lit_nlp.api",
+      "typing",
+      "os",
+      "absltest",
+      "epath",
+      "numpy",
+      "collections.abc",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/model.py",
+    "dependencies": [
+      "multiprocessing.pool",
+      "types",
+      "lit_nlp.api",
+      "logging",
+      "typing",
+      "inspect",
+      "Optional",
+      "numpy",
+      "lit_nlp.lib",
+      "absl",
+      "dataset",
+      "itertools",
+      "collections.abc",
+      "abc",
+      "Iterable",
+      "utils"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/types.py",
+    "dependencies": [
+      "Callable",
+      "enum",
+      "dtypes",
+      "etils",
+      "Any",
+      "lit_nlp.api",
+      "math",
+      "typing",
+      "inspect",
+      "os",
+      "epath",
+      "numpy",
+      "attr",
+      "collections.abc",
+      "abc",
+      "numbers"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/model_test.py",
+    "dependencies": [
+      "types",
+      "parameterized",
+      "lit_nlp.api",
+      "model",
+      "absltest",
+      "dataset",
+      "absl.testing"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/layout.py",
+    "dependencies": [
+      "enum",
+      "dtypes",
+      "lit_nlp.api",
+      "typing",
+      "Mapping",
+      "Optional",
+      "attr",
+      "collections.abc"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/components.py",
+    "dependencies": [
+      "types",
+      "Any",
+      "Sequence",
+      "lit_nlp.api",
+      "model",
+      "typing",
+      "inspect",
+      "dataset",
+      "collections.abc",
+      "abc"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/testdata/count_examples.indexed.lit.jsonl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/testdata/count_examples.indexed.lit.jsonl.spec",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/testdata/count_examples.lit.jsonl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/api/testdata/count_examples.lit.jsonl.spec",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/main.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/declaration.d.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/url_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/focus_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/classification_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/color_service_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/state_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/data_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/modules_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/group_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/api_service_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/group_service_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/selection_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/settings_service_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/api_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/color_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/data_service_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/services.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/settings_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/status_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/modules_service_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/classification_service_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/slice_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/services/lit_service.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/numeric_input_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/export_controls.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/expansion_panel.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/score_bar.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/popup_container.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/table_text_cell.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/fused_button_bar.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/table_utils.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/data_matrix.ts",
+    "dependencies": [
+      "@material/mwc-icon"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/checkbox_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/fused_button_bar_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/annotated_text_vis.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/fused_button_bar.ts",
+    "dependencies": [
+      "./tooltip"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/tooltip_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/line_chart.ts",
+    "dependencies": [
+      "../elements/spinner"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/showmore.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/token_chips.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/menu.ts",
+    "dependencies": [
+      "@material/mwc-list/mwc-list-item"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/table.ts",
+    "dependencies": [
+      "./export_controls",
+      "./popup_container",
+      "./checkbox",
+      "@material/mwc-icon"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/showmore.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/frames_window.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/checkbox.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/expansion_panel_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/token_chips_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/table_text_cell_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/expansion_panel.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/spinner.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/threshold_slider.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/data_matrix.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/switch.ts",
+    "dependencies": [
+      "@material/mwc-switch"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/generated_text_vis.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/interpreter_controls.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/tooltip.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/tcav_score_bar.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/popup_container.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/table_types.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/lit_input_field.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/color_legend.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/interpreter_controls.ts",
+    "dependencies": [
+      "../elements/numeric_input",
+      "./checkbox"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/generated_text_vis.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/table_utils_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/interstitial.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/color_legend.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/menu.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/interstitial.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/numeric_input.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/tooltip.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/table.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/bar_chart.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/export_controls.ts",
+    "dependencies": [
+      "./popup_container"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/annotated_text_vis.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/bar_chart.ts",
+    "dependencies": [
+      "../elements/spinner"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/token_chips.ts",
+    "dependencies": [
+      "./tooltip"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/frames_window.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/switch_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/numeric_input.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/showmore_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/line_chart.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/popup_container_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/elements/lit_input_field_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/webpack/config.js",
+    "dependencies": [
+      "webpack",
+      "filemanager-webpack-plugin",
+      "terser-webpack-plugin",
+      "path",
+      "glob",
+      "node-polyfill-webpack-plugin"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/webpack/lit-css-loader.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/lit_app.ts",
+    "dependencies": [
+      "./modules",
+      "./app_statusbar",
+      "./app_toolbar"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/app_toolbar.ts",
+    "dependencies": [
+      "./main_toolbar",
+      "./documentation",
+      "@material/mwc-icon",
+      "./global_settings"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/faceting_control_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/documentation_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/app_statusbar.ts",
+    "dependencies": [
+      "../elements/spinner",
+      "@material/mwc-icon",
+      "./global_settings"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/lit_app_styles.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/app.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/faceting_control.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/modules.ts",
+    "dependencies": [
+      "@material/mwc-icon"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/documentation.ts",
+    "dependencies": [
+      "../elements/checkbox"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/documentation.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/app_toolbar.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/widget_group.ts",
+    "dependencies": [
+      "../elements/spinner",
+      "@material/mwc-icon-button-toggle",
+      "@material/mwc-icon",
+      "../elements/checkbox",
+      "../elements/tooltip"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/global_settings.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/main_toolbar.ts",
+    "dependencies": [
+      "../elements/popup_container",
+      "@material/mwc-icon"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/widget.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/slice_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/widget_group.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/main_toolbar.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/faceting_control.ts",
+    "dependencies": [
+      "../elements/popup_container"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/slice_module.ts",
+    "dependencies": [
+      "../elements/export_controls"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/lit_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/app_statusbar.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/modules.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/core/global_settings.ts",
+    "dependencies": [
+      "@material/mwc-radio",
+      "placeholder",
+      "../elements/checkbox",
+      "@material/mwc-formfield",
+      "@material/mwc-textfield"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/confusion_matrix_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/data_table_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/datapoint_editor_module.ts",
+    "dependencies": [
+      "../elements/checkbox"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/generator_module.ts",
+    "dependencies": [
+      "../elements/interstitial",
+      "../elements/interpreter_controls",
+      "@material/mwc-icon"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/generated_text_module.ts",
+    "dependencies": [
+      "../elements/generated_text_vis",
+      "../elements/switch"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/feature_attribution_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/multilabel_module.ts",
+    "dependencies": [
+      "../elements/score_bar"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/pdp_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/salience_clustering_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/curves_module.ts",
+    "dependencies": [
+      "../elements/expansion_panel",
+      "../elements/line_chart"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/documentation_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/legacy_sequence_salience_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/classification_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/tcav_module.ts",
+    "dependencies": [
+      "../elements/tcav_score_bar",
+      "../elements/spinner"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/salience_clustering_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/curves_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/dive_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/generated_text_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/tcav_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/pdp_module.ts",
+    "dependencies": [
+      "../elements/line_chart",
+      "../elements/bar_chart"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/embeddings_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/annotated_text_module.ts",
+    "dependencies": [
+      "../elements/annotated_text_vis"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/data_table_module.ts",
+    "dependencies": [
+      "../elements/checkbox",
+      "../elements/popup_container"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/scalar_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/salience_map_module.ts",
+    "dependencies": [
+      "../elements/popup_container",
+      "../elements/spinner",
+      "../elements/numeric_input",
+      "../elements/token_chips"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/regression_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/tda_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/thresholder_module.ts",
+    "dependencies": [
+      "../elements/threshold_slider"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/sequence_salience_module.ts",
+    "dependencies": [
+      "../elements/interstitial",
+      "@material/mwc-icon",
+      "../elements/fused_button_bar",
+      "../elements/numeric_input",
+      "../elements/color_legend"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/datapoint_editor_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/legacy_sequence_salience_module.ts",
+    "dependencies": [
+      "../elements/numeric_input",
+      "../elements/token_chips",
+      "../elements/switch"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/classification_module.ts",
+    "dependencies": [
+      "../elements/score_bar",
+      "../elements/switch"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/salience_map_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/generated_image_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/tda_module.ts",
+    "dependencies": [
+      "../elements/interstitial",
+      "../elements/interpreter_controls",
+      "@material/mwc-icon"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/sequence_salience_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/metrics_module.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/feature_attribution_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/regression_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/confusion_matrix_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/multilabel_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/scalar_module.ts",
+    "dependencies": [
+      "../elements/expansion_panel",
+      "seedrandom"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/generator_module.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/modules/embeddings_module.ts",
+    "dependencies": [
+      "../elements/tooltip",
+      "@material/mwc-icon"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/type_rendering.ts",
+    "dependencies": [
+      "that"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/lit_types_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/utils_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/generated_text_utils_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/elements.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/shared_styles.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/caching.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/lit_types.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/utils.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/token_utils_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/colors.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/generated_text_utils.ts",
+    "dependencies": [
+      "difflib"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/token_utils.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/dtypes.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/colors_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/type_rendering_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/testing_utils.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/caching_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/types_test.ts",
+    "dependencies": [
+      "jasmine"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/lib/types.ts",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/static/potato.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "lit_nlp/client/static/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/.eleventy.js",
+    "dependencies": [
+      "markdown-it"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/local.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/deploy.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/package.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/zip.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/.eleventy.deploy.js",
+    "dependencies": [
+      "markdown-it"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/faq.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/demos.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/docker.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/conf.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/getting_started.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/frontend_development.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/ui_guide.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/api.md",
+    "dependencies": [
+      "lit_nlp.components",
+      "lit_nlp.examples.glue",
+      "lime_explainer",
+      "data",
+      "models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/glossary.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/components.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/index.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/sphinx_static/furo_custom.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/includes/global_styles.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/includes/highlight_demos.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/includes/demos.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/sphinx_src/images/lit-system-diagram.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/demos.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/tutorials.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/index.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/tutorials/sentiment.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/tutorials/tour.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/tutorials/tab-feat-attr.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/tutorials/text-salience.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/tutorials/tcav.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/tutorials/sequence-salience.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/css/new.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/css/main.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/css/prism-material-light.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/css/material.orange-cyan.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/css/material-components-web.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/css/material.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/js/material-components-web.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/js/material.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/js/material.min.js.map",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/js/age.js",
+    "dependencies": [
+      "document",
+      "pseudo"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/assets/images/pair-logo.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/demos/glue.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/demos/penguins.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/layouts/redirect.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/layouts/sub.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/layouts/main.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/layouts/tutorial.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/tutorial-link-element.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/inset-image-small.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/tutorial-breadcrumbs.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/footer.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/spacer.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/link-out.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/hero-element.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/footer-includes.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/home-cta-button.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/resource-card.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/display1.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/header.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/faq-element.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/capability-element.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/analytics.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/inset-image.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/home-features.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/info-box.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/external-demo-card.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/demo-card.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/expandable-info-box.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/header-includes.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/home-card.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/link-to.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/one-of-three-column.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "website/src/_includes/partials/display2.liquid",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  }
+]
